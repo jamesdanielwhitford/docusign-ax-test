@@ -1,0 +1,21 @@
+# Environment / credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Claude Code session files
+.claude/projects/
+**/*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# macOS
+.DS_Store
