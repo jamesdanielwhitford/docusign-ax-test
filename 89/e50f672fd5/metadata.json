@@ -1,0 +1,26 @@
+{
+  "cli_version": "0.5.1",
+  "checkpoint_id": "89e50f672fd5",
+  "strategy": "manual-commit",
+  "branch": "no-tools-web-search",
+  "checkpoints_count": 2,
+  "files_touched": [
+    ".gitignore",
+    "send_signature_request.py"
+  ],
+  "sessions": [
+    {
+      "metadata": "/89/e50f672fd5/0/metadata.json",
+      "transcript": "/89/e50f672fd5/0/full.jsonl",
+      "content_hash": "/89/e50f672fd5/0/content_hash.txt",
+      "prompt": "/89/e50f672fd5/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 42,
+    "cache_creation_tokens": 57094,
+    "cache_read_tokens": 1396382,
+    "output_tokens": 10964,
+    "api_call_count": 36
+  }
+}
