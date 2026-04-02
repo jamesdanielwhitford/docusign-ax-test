@@ -19,3 +19,6 @@ build/
 
 # macOS
 .DS_Store
+.claude
+node_modules
+.mcp.json
