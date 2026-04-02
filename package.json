@@ -1,0 +1,24 @@
+{
+  "name": "ax-test-no-tools",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jamesdanielwhitford/docusign-ax-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jamesdanielwhitford/docusign-ax-test/issues"
+  },
+  "homepage": "https://github.com/jamesdanielwhitford/docusign-ax-test#readme",
+  "dependencies": {
+    "docusign-esign": "^8.7.0",
+    "dotenv": "^17.4.0"
+  }
+}
